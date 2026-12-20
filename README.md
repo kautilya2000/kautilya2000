@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kautilyakankipati/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Based_in-United_States-1f2937?style=flat-square" alt="Based in the United States" />
-  <img src="https://img.shields.io/badge/Open_to-new_roles-3DDBB0?style=flat-square" alt="Open to new roles" />
 </p>
 
 I'm a backend-focused software engineer with **3+ years** of experience building cloud-native systems in **Java, Spring Boot and microservices**, most recently for government clients. Lately I spend my learning time on **AI engineering**: LLM features in Java with Spring AI, RAG, tool calling and MCP. I use Claude Code every day.
