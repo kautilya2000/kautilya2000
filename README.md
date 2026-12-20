@@ -1,34 +1,29 @@
-# Kautilya Kankipati
+<p align="center">
+  <img src="./assets/hero.svg" alt="Pixel portrait and dot-matrix name: Kautilya Kankipati, software engineer. Building reliable backends that put AI to work." width="100%" />
+</p>
 
-**Software Engineer · Building reliable backends that put AI to work**
+<p align="center">
+  <img src="./assets/about.svg" alt="git log of my career: building LLM features with Spring AI, RAG and MCP; Ledgerly; Claude Academy; RedMane Technology; AWS certifications; DevTown; Prodevans" width="100%" />
+</p>
 
-I'm a backend-focused software engineer with 3+ years of experience building cloud-native systems in Java, Spring Boot and microservices, across government, healthcare and fintech work. These days most of my learning goes into AI engineering: LLM features in Java with Spring AI, RAG, tool calling and MCP, and I use Claude Code every day.
+<p align="center">
+  <img src="./assets/stack.svg" alt="Stack: Java, Spring Boot, microservices, Kafka, Spring AI, RAG, MCP, AWS, Azure, Docker, Kubernetes, PostgreSQL and more" width="100%" />
+</p>
 
-## What I work on
+<p align="center">
+  <img src="./assets/stats.svg" alt="Stats for the last 12 months and language breakdown" width="100%" />
+</p>
 
-- **Backend:** Java, Spring Boot, microservices, REST, GraphQL and SOAP APIs, Kafka
-- **AI engineering:** Spring AI, RAG, tool calling, MCP, structured LLM output
-- **Cloud and delivery:** AWS, Azure, Docker, Kubernetes, Jenkins, GitHub Actions
-- **Data:** PostgreSQL, MySQL, MS SQL Server, MongoDB
-- **Frontend when needed:** React, React Native, TypeScript
-- **Observability and quality:** ELK, Datadog, JUnit, SonarQube
+<p align="center">
+  <img src="./assets/streak.svg" alt="Contribution heatmap for the last 12 months" width="100%" />
+</p>
 
-## Projects
+<p align="center">
+  <img src="./assets/projects.svg" alt="projects" width="100%" />
+  <a href="https://github.com/kautilya2000/ledgerly"><img src="./assets/ledgerly.svg" alt="ledgerly: family expense tracker with an LLM voice assistant" width="49%" /></a>
+  <a href="https://github.com/kautilya2000/german-a1-hub"><img src="./assets/german-a1-hub.svg" alt="german-a1-hub: interactive German A1 course" width="49%" /></a>
+</p>
 
-- **[Ledgerly](https://github.com/kautilya2000/ledgerly):** a family expense tracker with a voice assistant. An LLM Edge Function turns speech into validated JSON, with an offline fallback parser, row-level security in Supabase, CI and tests. React Native, TypeScript, Supabase.
-- **[Deutsch A1 Hub](https://github.com/kautilya2000/german-a1-hub):** an interactive German A1 learning app in a single HTML file, with exercises, games and a pronunciation coach.
-
-## Certifications
-
-- AWS Certified Developer – Associate
-- AWS Certified Cloud Practitioner (2023)
-- ServiceNow Certified System Administrator
-- Anthropic Claude Academy: Claude 101, Claude Code 101, Claude Platform 101
-
-## Education
-
-M.S. in Computer Science, Kennesaw State University
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/kautilyakankipati/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/kautilyakankipati/"><img src="./assets/connect.svg" alt="Connect on LinkedIn" width="100%" /></a>
+</p>
